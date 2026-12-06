@@ -1,17 +1,87 @@
 {
   "siteTitle": "DifferenzTon – Festival für Neue Musik",
   "edition": "2027",
-  "city": "Wien / Vienna",
-  "date": "Mitte Oktober 2027",
-  "venue": "Wird bekanntgegeben / To be announced",
-  "email": "info@differenzton.at",
-  "description_de": "Ein Festival für Neue Musik. Hörgewohnheiten verschieben. Perspektiven öffnen.",
-  "description_en": "A festival for new music. Shifting listening habits. Opening perspectives.",
+  "city": {
+    "de": "Wien",
+    "en": "Vienna"
+  },
+  "date": {
+    "de": "Mitte Oktober 2027",
+    "en": "Mid-October 2027"
+  },
+  "venue": {
+    "de": "Wird bekanntgegeben",
+    "en": "To be announced"
+  },
+  "email": "",
+  "contactPending": {
+    "de": "Kontaktadresse folgt",
+    "en": "Contact address to follow"
+  },
+  "festivalLead": {
+    "de": "Differenz ist kein Abstand. Sie ist der Anfang einer Bewegung.",
+    "en": "Difference is not distance. It is the beginning of a movement."
+  },
+  "festivalDescription": {
+    "de": "DifferenzTon schafft einen Raum für aktuelle Musik, ungewöhnliche Hörperspektiven und künstlerische Begegnungen. Zwischen Komposition und Improvisation, Klang und Raum, Konzentration und Experiment.",
+    "en": "DifferenzTon creates a space for current music, unusual listening perspectives and artistic encounters. Between composition and improvisation, sound and space, concentration and experiment."
+  },
+  "programIntro": {
+    "de": "Die erste Ausgabe von DifferenzTon findet Mitte Oktober 2027 in Wien statt. Das Programm wird in Kürze bekanntgegeben.",
+    "en": "The first edition of DifferenzTon takes place in Vienna in mid-October 2027. The programme will be announced soon."
+  },
+  "event": {
+    "title": {
+      "de": "Neue Musik in Bewegung",
+      "en": "New music in motion"
+    },
+    "description": {
+      "de": "Konzerte, Begegnungen und neue Perspektiven. Details zu Künstler:innen, Werken und Spielorten folgen.",
+      "en": "Concerts, encounters and new perspectives. Details on artists, works and venues to follow."
+    },
+    "status": {
+      "de": "Ort folgt",
+      "en": "Venue TBA"
+    }
+  },
+  "artistsText": {
+    "de": "Komponist:innen, Interpret:innen und künstlerische Positionen der ersten Ausgabe werden hier vorgestellt. Das Line-up folgt.",
+    "en": "Composers, performers and artistic positions of the first edition will be presented here. Line-up coming soon."
+  },
+  "aboutText": {
+    "de": "Eine Initiative für zeitgenössische Musik und interdisziplinäre künstlerische Praxis in Wien.",
+    "en": "An initiative for contemporary music and interdisciplinary artistic practice in Vienna."
+  },
   "board": [
-    {"role":"Präsidentin","name":"BA MA Irati Goñi Leoz"},
-    {"role":"Schriftführer","name":"BSc Miguel Segura Sogorb"},
-    {"role":"Kassierin","name":"Mag. art. Maria Martorell Andreu"},
-    {"role":"Stellvertreter","name":"Mag. art. Juan Alonso Moreda"}
+    {
+      "role": {
+        "de": "Präsidentin",
+        "en": "President"
+      },
+      "name": "BA MA Irati Goñi Leoz"
+    },
+    {
+      "role": {
+        "de": "Schriftführer",
+        "en": "Secretary"
+      },
+      "name": "BSc Miguel Segura Sogorb"
+    },
+    {
+      "role": {
+        "de": "Kassierin",
+        "en": "Treasurer"
+      },
+      "name": "Mag. art. Maria Martorell Andreu"
+    },
+    {
+      "role": {
+        "de": "Stellvertreter",
+        "en": "Deputy chair"
+      },
+      "name": "Mag. art. Juan Alonso Moreda"
+    }
   ],
-  "events": [], "artists": [], "archive": []
+  "artists": [],
+  "archive": []
 }
