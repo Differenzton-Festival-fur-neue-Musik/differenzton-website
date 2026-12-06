@@ -1,0 +1,17 @@
+{
+  "siteTitle": "DifferenzTon – Festival für Neue Musik",
+  "edition": "2027",
+  "city": "Wien / Vienna",
+  "date": "Mitte Oktober 2027",
+  "venue": "Wird bekanntgegeben / To be announced",
+  "email": "info@differenzton.at",
+  "description_de": "Ein Festival für Neue Musik. Hörgewohnheiten verschieben. Perspektiven öffnen.",
+  "description_en": "A festival for new music. Shifting listening habits. Opening perspectives.",
+  "board": [
+    {"role":"Präsidentin","name":"BA MA Irati Goñi Leoz"},
+    {"role":"Schriftführer","name":"BSc Miguel Segura Sogorb"},
+    {"role":"Kassierin","name":"Mag. art. Maria Martorell Andreu"},
+    {"role":"Stellvertreter","name":"Mag. art. Juan Alonso Moreda"}
+  ],
+  "events": [], "artists": [], "archive": []
+}
