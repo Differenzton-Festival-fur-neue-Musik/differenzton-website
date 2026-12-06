@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+backend:
+  name: github
+  repo: Differenzton-Festival-fur-neue-Musik/differenzton-website
+  branch: main
+  auth_type: additions
+  base_url: https://YOUR-WORKER.workers.dev
+
+media_folder: /media
+public_folder: /media
+app_title: DifferenzTon — Verwaltung
+
+collections:
+  - name: website
+    label: Website-Inhalte
+    files:
+      - name: homepage
+        label: Startseite & Festival
+        file: content.json
+        format: json
+        fields:
+          - name: siteTitle
+            label: Seitentitel
+            widget: string
+          - name: edition
+            label: Ausgabe
+            widget: string
+          - name: city
+            label: Stadt
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: string }
+              - { name: en, label: Englisch, widget: string }
+          - name: date
+            label: Festivaldatum
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: string }
+              - { name: en, label: Englisch, widget: string }
+          - name: venue
+            label: Veranstaltungsort
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: string }
+              - { name: en, label: Englisch, widget: string }
+          - name: email
+            label: Kontakt-E-Mail
+            widget: string
+            required: false
+            hint: Leer lassen, solange die offizielle Adresse noch nicht eingerichtet ist.
+          - name: contactPending
+            label: Kontakt-Hinweis
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: string }
+              - { name: en, label: Englisch, widget: string }
+          - name: festivalLead
+            label: Festival — Leitsatz
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: text }
+              - { name: en, label: Englisch, widget: text }
+          - name: festivalDescription
+            label: Festival — Beschreibung
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: text }
+              - { name: en, label: Englisch, widget: text }
+          - name: programIntro
+            label: Programm — Einführung
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: text }
+              - { name: en, label: Englisch, widget: text }
+          - name: event
+            label: Programmeintrag der ersten Ausgabe
+            widget: object
+            fields:
+              - name: title
+                label: Titel
+                widget: object
+                fields:
+                  - { name: de, label: Deutsch, widget: string }
+                  - { name: en, label: Englisch, widget: string }
+              - name: description
+                label: Beschreibung
+                widget: object
+                fields:
+                  - { name: de, label: Deutsch, widget: text }
+                  - { name: en, label: Englisch, widget: text }
+              - name: status
+                label: Ort / Status
+                widget: object
+                fields:
+                  - { name: de, label: Deutsch, widget: string }
+                  - { name: en, label: Englisch, widget: string }
+          - name: artistsText
+            label: Künstler:innen — Einführung
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: text }
+              - { name: en, label: Englisch, widget: text }
+          - name: aboutText
+            label: Über uns
+            widget: object
+            fields:
+              - { name: de, label: Deutsch, widget: text }
+              - { name: en, label: Englisch, widget: text }
+          - name: board
+            label: Vorstand
+            widget: list
+            summary: '{{name}}'
+            fields:
+              - name: role
+                label: Funktion
+                widget: object
+                fields:
+                  - { name: de, label: Deutsch, widget: string }
+                  - { name: en, label: Englisch, widget: string }
+              - { name: name, label: Name, widget: string }
+          - name: artists
+            label: Künstler:innen — Daten
+            widget: list
+            required: false
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: bio_de, label: Biografie Deutsch, widget: text, required: false }
+              - { name: bio_en, label: Biography English, widget: text, required: false }
+              - { name: photo, label: Foto, widget: image, required: false }
+          - name: archive
+            label: Festivalarchiv
+            widget: list
+            required: false
+            fields:
+              - { name: year, label: Jahr, widget: string }
+              - { name: title, label: Ausgabe / Titel, widget: string }
+              - { name: description_de, label: Beschreibung Deutsch, widget: text, required: false }
+              - { name: description_en, label: Description English, widget: text, required: false }
