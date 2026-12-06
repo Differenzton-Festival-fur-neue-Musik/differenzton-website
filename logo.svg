@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563 833" role="img" aria-labelledby="title"><title id="title">DifferenzTon symbol</title><rect x="490" y="0" width="71" height="531" fill="#004aad"/><ellipse cx="281.5" cy="539.5" rx="246" ry="257" fill="none" stroke="#ff66c4" stroke-width="70"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title">
+  <title id="title">DifferenzTon symbol</title>
+  <rect x="218" y="0" width="20" height="180" fill="#004aad"/>
+  <circle cx="130" cy="180" r="78" fill="none" stroke="#ff66c4" stroke-width="22"/>
+</svg>
