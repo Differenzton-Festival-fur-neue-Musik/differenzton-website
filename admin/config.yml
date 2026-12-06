@@ -4,7 +4,7 @@ backend:
   repo: Differenzton-Festival-fur-neue-Musik/differenzton-website
   branch: main
   auth_type: additions
-  base_url: https://YOUR-WORKER.workers.dev
+  base_url: https://differenztonweb.differenzton.workers.dev
 
 media_folder: /media
 public_folder: /media
