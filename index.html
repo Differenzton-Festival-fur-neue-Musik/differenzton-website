@@ -100,8 +100,45 @@ hero.addEventListener('pointerleave',()=>{
     markStage.style.setProperty('--field-rotation','0deg');
   }
 });
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let clock=0;function draw(){if(!reduced)clock+=1;ctx.clearRect(0,0,w,h);const cx=w*.66,cy=h*.49;for(let i=0;i<17;i++){const radius=48+i*19;ctx.beginPath();for(let a=0;a<=Math.PI*2+.04;a+=.035){const bx=cx+Math.cos(a)*radius,by=cy+Math.sin(a)*radius;const d=px>-100?Math.hypot(bx-px,by-py):999;const influence=px>-100?Math.max(0,1-d/260):0;const wave=Math.sin(a*5+i*.35+clock*.00035)*5+Math.cos(a*3-clock*.00022)*3+influence*22*Math.sin(a*8+clock*.0012);const x=cx+Math.cos(a)*(radius+wave),y=cy+Math.sin(a)*(radius+wave);if(a===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}ctx.strokeStyle=i%4===0?'rgba(240,82,170,.22)':'rgba(23,77,183,.13)';ctx.lineWidth=i%4===0?1.1:.65;ctx.stroke()}
-if(px>-100){const dx=px-cx,dy=py-cy,dist=Math.hypot(dx,dy);ctx.beginPath();ctx.arc(px,py,Math.max(30,Math.min(190,dist*.32)),0,Math.PI*2);ctx.strokeStyle='rgba(240,82,170,.35)';ctx.lineWidth=1;ctx.stroke()}if(!reduced)raf=requestAnimationFrame(draw)}draw();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let clock=0;
+function draw(){
+  if(!reduced)clock+=1;
+  ctx.clearRect(0,0,w,h);
+  const cx=w*.66,cy=h*.49;
+  const sx=w*.43,sy=h*.53;
+  for(let i=0;i<20;i++){
+    const radius=42+i*17;
+    ctx.beginPath();
+    for(let a=0;a<=Math.PI*2+.04;a+=.035){
+      const bx=cx+Math.cos(a)*radius,by=cy+Math.sin(a)*radius;
+      const secondary=Math.hypot(bx-sx,by-sy);
+      const primaryWave=Math.sin(a*4.5+i*.22-clock*.008)*4.2;
+      const interference=Math.sin(secondary*.026-clock*.012+i*.34)*7.5;
+      const crossWave=Math.cos(a*7-secondary*.012+clock*.006)*2.8;
+      const d=px>-100?Math.hypot(bx-px,by-py):999;
+      const influence=px>-100?Math.max(0,1-d/300):0;
+      const cursorWave=influence*18*Math.sin(a*8+clock*.018);
+      const distortion=primaryWave+interference+crossWave+cursorWave;
+      const x=cx+Math.cos(a)*(radius+distortion);
+      const y=cy+Math.sin(a)*(radius+distortion);
+      if(a===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+    }
+    const accent=i%5===0;
+    ctx.strokeStyle=accent?'rgba(240,82,170,.25)':'rgba(23,77,183,.15)';
+    ctx.lineWidth=accent?1.15:.7;
+    ctx.stroke();
+  }
+  if(px>-100){
+    const dx=px-cx,dy=py-cy,dist=Math.hypot(dx,dy);
+    ctx.beginPath();
+    ctx.arc(px,py,Math.max(30,Math.min(190,dist*.32)),0,Math.PI*2);
+    ctx.strokeStyle='rgba(240,82,170,.38)';
+    ctx.lineWidth=1;
+    ctx.stroke();
+  }
+  if(!reduced)raf=requestAnimationFrame(draw);
+}
+draw();
 let lastY=0;addEventListener('scroll',()=>{const y=scrollY;lastY=y;const max=document.documentElement.scrollHeight-innerHeight;document.getElementById('progressBar').style.transform='scaleX('+(max>0?y/max:0)+')';const mark=document.getElementById('markStage');if(mark&&innerWidth>760&&!reduced){mark.style.translate='0 '+Math.max(-24,Math.min(24,y*.025))+'px';mark.style.rotate=(Math.max(-4,Math.min(4,y*.006)))+'deg'}document.getElementById('readout').textContent='Signal / '+String(Math.floor(y/180)+1).padStart(2,'0')});
 </script>
 <script>
