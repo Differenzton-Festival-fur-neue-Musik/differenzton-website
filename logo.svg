@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 275" role="img" aria-labelledby="title">
   <title id="title">Differenzton symbol</title>
-  <rect x="171" y="0" width="22" height="174" fill="#0048a3"/>
+  <defs>
+    <mask id="stem-mask">
+      <rect width="200" height="275" fill="white"/>
+      <circle cx="99" cy="174" r="89" fill="black"/>
+    </mask>
+  </defs>
+  <rect x="171" y="0" width="22" height="174" fill="#0048a3" mask="url(#stem-mask)"/>
   <circle cx="99" cy="174" r="89" fill="none" stroke="#fd5ebc" stroke-width="22"/>
 </svg>
