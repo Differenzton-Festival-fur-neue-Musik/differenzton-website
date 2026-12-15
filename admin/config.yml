@@ -8,7 +8,7 @@ backend:
 
 media_folder: /media
 public_folder: /media
-app_title: DifferenzTon — Verwaltung
+app_title: Differenzton — Verwaltung
 
 collections:
   - name: website
