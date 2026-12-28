@@ -6,6 +6,6 @@
       <ellipse cx="99" cy="174" rx="82" ry="64" transform="rotate(-18 99 174)" fill="black"/>
     </mask>
   </defs>
-  <rect x="171" y="0" width="22" height="174" fill="#0048a3" mask="url(#stem-mask)"/>
+  <rect x="168" y="0" width="22" height="174" fill="#0048a3" mask="url(#stem-mask)"/>
   <ellipse cx="99" cy="174" rx="82" ry="64" transform="rotate(-18 99 174)" fill="none" stroke="#fd5ebc" stroke-width="22"/>
 </svg>
