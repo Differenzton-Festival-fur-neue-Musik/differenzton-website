@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title">
   <title id="title">Differenzton symbol</title>
-  <path d="M24 112 H52 L72 52 L101 151 L127 82 L146 112 H176" fill="none" stroke="#0048a3" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M24 143 H57 L77 105 L99 143 L121 105 L143 143 H176" fill="none" stroke="#fd5ebc" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M8 116 C34 116 38 30 72 30 C105 30 105 170 137 170 C162 170 169 78 192 78" fill="none" stroke="#0048a3" stroke-width="18" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M8 151 C39 151 48 112 77 112 C106 112 111 63 141 63 C162 63 177 91 192 91" fill="none" stroke="#fd5ebc" stroke-width="10" stroke-linecap="square" stroke-linejoin="round"/>
 </svg>
